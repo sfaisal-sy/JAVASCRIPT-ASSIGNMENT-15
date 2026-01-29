@@ -1,0 +1,40 @@
+
+body{
+    background-color: black;
+    color: antiquewhite;
+    
+}
+
+img {
+    height: 40%;
+}
+
+#imag {
+    height: 60vh;
+    
+    background-image: url(/IMAGES/nYuVFMIa.gif);
+    background-repeat: no-repeat;
+    background-size: cover;  
+    border: 2px solid red;
+}
+ 
+.spidey1 {
+
+    position: relative;   /* allows movement */
+    top: 240px;          /*  starting position */
+    left: 530px;
+    cursor: pointer;     /*  shows it's clickable*/
+    transition: left 0.3s linear; /* smooth movement */
+}
+
+/*  
+.spidey2 {
+
+    position: relative;   /* allows movement */
+    top: 400px;          /*  starting position */
+    left: 780px;
+    cursor: pointer;     /*  shows it's clickable*/
+    transition: left 0.3s linear; /* smooth movement */
+    
+}
+ */
